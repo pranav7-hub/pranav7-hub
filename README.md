@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Pranav 👋
 
-<!--
-**pranav7-hub/pranav7-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech IT @ MIT Manipal  
+📊 Interested in Data Science, Finance & Consulting  
+🚀 Currently building ML and analytics projects  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python, SQL
+- Machine Learning (XGBoost, CatBoost)
+- Data Analysis (Pandas, NumPy)
+- React (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- 🎯 Student Dropout Prediction (ML using XGBoost & CatBoost)
+- 🎬 Movie Explorer (React App)
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/pranav-ganesh-04b9841a1/
